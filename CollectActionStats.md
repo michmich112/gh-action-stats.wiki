@@ -4,7 +4,7 @@ The `CollectActionStats` operation receives and persists an analytics pulse from
 ## Data
 | Parameter          | Value                                                          |
 |--------------------|----------------------------------------------------------------|
-| Prod Endpoint      | `TBD`                                                          |
+| Prod Endpoint      | https://4k9z85wrqb.execute-api.us-east-1.amazonaws.com/collect |
 | Dev Endpoint       | https://orhuv0pgd7.execute-api.us-east-1.amazonaws.com/collect |
 | Method             | `POST`                                                         |
 | Target Latency     | < 500ms                                                        |
