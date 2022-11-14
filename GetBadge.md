@@ -3,7 +3,7 @@ The `GetBadge` operation retrieves an SVG metric badge for the requested action 
 The operation verifies if the badge has already been generated and if it is up to date.\
 If the badge is outdated, then a request is sent to the [`RefreshBadge`](https://github.com/michmich112/gh-action-stats/wiki/RefreshBadge) operation to be updated and persisted in the Supabase storage bucket.\
 Every badge request is logged so that users can track interest in their GitHub Action.\
-The user can pass the UTM parameters to track where the badge was requested from and the vectors of propagation for the GitHub Action.\
+The user can pass the UTM parameters to track where the badge was requested from and the vectors of propagation for the GitHub Action.
 
 ## Data
 | Parameter          | Value                                                                      |
@@ -14,12 +14,10 @@ The user can pass the UTM parameters to track where the badge was requested from
 | Target Latency     | < 700ms                                                                    |
 | Target P95 Latency | < 500ms                                                                    |
 
-### Env Variables
+## Env Variables
 | Variable       | Required | Description |
 |----------------|----------|-------------|
 | `PG_URI`       | `True` | Postgres Connection Uri: `postgresql://<username>:<password>@<host>:<port>/<database>` |
-| `SUPABASE_URL` | `True` | Url to the Supabase instance (c.f. Supabase docs) |
-| `SUPABASE_KEY` | `True` | Anon Private Key for the Supabase instance |
 
 ## Architecture
 
